@@ -101,6 +101,9 @@ type BridgeConfig struct {
 	Permissions                   PermissionConfig   `yaml:"permissions"`
 	Backfill                      BackfillConfig     `yaml:"backfill"`
 	Proxy                         ProxyConfig        `yaml:"proxy"`
+
+	// Not part of upstream, see preserve.go.
+	PreserveDeletes PreserveDeletesConfig `yaml:"preserve_deletes"`
 }
 
 type MatrixConfig struct {
